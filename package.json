@@ -30,7 +30,7 @@
     "SECURITY.md"
   ],
   "engines": {
-    "node": ">=18"
+    "node": ">=26.13.1"
   },
   "keywords": ["claude-code", "codex", "tts", "voice", "hooks", "agent", "summaries"],
   "scripts": {
